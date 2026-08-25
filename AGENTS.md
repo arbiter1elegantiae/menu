@@ -2,7 +2,7 @@
 
 ## Before Working
 
-- Read [VISION.md](VISION.md) before product or architectural work.
+- Read [VISION.md](VISION.md) and [ARCHITECTURE.md](ARCHITECTURE.md) before implementation or product and architectural work.
 - Read the complete linked GitHub issue before implementation.
 - Work only within the issue's stated scope and exclusions.
 - Ask for clarification if acceptance criteria conflict or are materially ambiguous.

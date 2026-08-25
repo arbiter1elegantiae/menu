@@ -11,6 +11,7 @@ Read the [product vision](VISION.md) before making product or architectural deci
 This repository is in its engineering-foundation phase. Application code, local services, CI, and deployment configuration are intentionally not present yet.
 
 - [Contributing workflow](CONTRIBUTING.md)
+- [System architecture](ARCHITECTURE.md)
 - [Development standards](docs/development.md)
 - [Architecture Decision Records](docs/adr/README.md)
 - [Instructions for coding agents](AGENTS.md)

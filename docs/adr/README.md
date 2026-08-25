@@ -7,3 +7,7 @@ Create an ADR when a decision is expensive to reverse, shared across multiple pa
 Do not create ADRs for routine implementation details or easily reversible library choices.
 
 Create new records as `docs/adr/NNNN-short-title.md`, using [template.md](template.md). Number records sequentially with four digits. ADRs are immutable after acceptance; supersede an earlier decision with a new ADR rather than rewriting history.
+
+## Accepted Decisions
+
+- [ADR 0001: Adopt A Mobile-First Modular Monolith](0001-adopt-mobile-first-modular-monolith.md)
