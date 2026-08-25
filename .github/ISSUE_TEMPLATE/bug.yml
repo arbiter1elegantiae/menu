@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible defect.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed Behavior
+      description: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction Steps
+      description: Provide the smallest reliable reproduction.
+    validations:
+      required: true
+  - type: textarea
+    id: test-strategy
+    attributes:
+      label: Regression Test Strategy
+      description: How will a fix prevent recurrence?
+    validations:
+      required: true
+  - type: textarea
+    id: considerations
+    attributes:
+      label: Cost, Privacy, Security, Or Migration Considerations
+      description: State applicable implications or write "None identified".
+    validations:
+      required: true
