@@ -1,0 +1,41 @@
+name: Engineering task
+description: Propose an internal, infrastructure, dependency, or tooling outcome.
+title: "[Engineering] "
+labels: ["area:engineering"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context And Outcome
+      description: What engineering outcome is needed and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: List observable, testable conditions of completion.
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out Of Scope
+      description: State important exclusions.
+    validations:
+      required: true
+  - type: textarea
+    id: test-strategy
+    attributes:
+      label: Verification Strategy
+      description: How will the change be verified?
+    validations:
+      required: true
+  - type: textarea
+    id: considerations
+    attributes:
+      label: Cost, Privacy, Security, Or Migration Considerations
+      description: State applicable implications or write "None identified".
+    validations:
+      required: true

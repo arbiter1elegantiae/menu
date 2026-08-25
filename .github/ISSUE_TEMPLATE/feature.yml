@@ -1,0 +1,44 @@
+name: Feature
+description: Propose a user or product outcome.
+title: "[Feature] "
+labels: ["type:feature"]
+body:
+  - type: markdown
+    attributes:
+      value: "Describe one independently deliverable outcome."
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What user or product outcome should exist?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: List observable, testable conditions of completion.
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out Of Scope
+      description: State important exclusions.
+    validations:
+      required: true
+  - type: textarea
+    id: test-strategy
+    attributes:
+      label: Test Strategy
+      description: How should the behavior be verified?
+    validations:
+      required: true
+  - type: textarea
+    id: considerations
+    attributes:
+      label: Cost, Privacy, Security, Or Migration Considerations
+      description: State applicable implications or write "None identified".
+    validations:
+      required: true
