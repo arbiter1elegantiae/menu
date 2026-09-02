@@ -41,7 +41,7 @@ A change is complete when:
 
 ## Quality Gates
 
-The workspace-bootstrap issue will define executable commands. Once available, changes must run the relevant formatting, static analysis, type checking, unit/integration tests, contract generation checks, and build validation before completion.
+The remaining workspace-bootstrap issues will define executable application quality commands. Once available, changes must run the relevant formatting, static analysis, type checking, unit/integration tests, contract generation checks, and build validation before completion.
 
 Until then, do not claim that commands, CI workflows, or deployment checks exist.
 

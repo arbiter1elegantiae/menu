@@ -17,7 +17,7 @@ Architecture-affecting changes must update this document or explain why no updat
 
 ## Current State
 
-**Current:** The repository contains the product vision, contribution workflow, development standards, agent instructions, GitHub templates, and ADR process. It does not yet contain an executable mobile application, backend, worker, database configuration, CI workflow, or deployment configuration.
+**Current:** The repository contains the product vision, contribution workflow, development standards, agent instructions, GitHub templates, ADR process, and a Compose-managed local PostgreSQL/PostGIS development dependency. It does not yet contain an executable mobile application, backend, worker, media storage implementation, CI workflow, or deployment configuration.
 
 ## System Context
 
