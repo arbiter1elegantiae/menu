@@ -1,14 +1,14 @@
 # Menu
 
-Menu is a native-mobile-first application for creating structured restaurant menus and sharing trustworthy, dish-level feedback.
+Menu helps diners decide **what to order here** and **where to find a dish or drink nearby**.
 
-## Product
+The first release is a native mobile app for Italy. Diners build each venue's catalogue one review at a time.
 
-Read the [product vision](VISION.md) before making product or architectural decisions.
+Read the [v0.1 product vision](VISION.md) and [architecture](ARCHITECTURE.md) before making product or technical decisions.
 
 ## Development
 
-This repository is in its engineering-foundation phase. The local PostgreSQL/PostGIS dependency is available; the mobile application, backend, worker, media storage, CI, and deployment configuration are intentionally not present yet.
+The repository is in its engineering foundation phase. Only the local PostgreSQL/PostGIS service is runnable. The mobile app, backend, venue import, CI and deployment are still to come.
 
 ### Local PostgreSQL/PostGIS
 
@@ -46,8 +46,9 @@ docker compose -f infra/compose.yaml down -v
 
 The service listens only on `127.0.0.1:54329` and uses development-only credentials defined in `infra/compose.yaml`. The official PostGIS image currently runs as `linux/amd64`; Docker Desktop emulates it on Apple Silicon. Do not use it for production data.
 
+## Contributing
+
 - [Contributing workflow](CONTRIBUTING.md)
-- [System architecture](ARCHITECTURE.md)
 - [Development standards](docs/development.md)
 - [Architecture Decision Records](docs/adr/README.md)
 - [Instructions for coding agents](AGENTS.md)

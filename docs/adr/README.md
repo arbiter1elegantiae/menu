@@ -10,4 +10,5 @@ Create new records as `docs/adr/NNNN-short-title.md`, using [template.md](templa
 
 ## Accepted Decisions
 
-- [ADR 0001: Adopt A Mobile-First Modular Monolith](0001-adopt-mobile-first-modular-monolith.md)
+- [ADR 0001: Adopt A Mobile-First Modular Monolith](0001-adopt-mobile-first-modular-monolith.md) — ADR 0002 supersedes the worker and image storage requirements for v0.1.
+- [ADR 0002: Build Venue Catalogues From Reviews](0002-build-venue-catalogues-from-reviews.md)

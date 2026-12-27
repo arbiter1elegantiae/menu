@@ -10,7 +10,7 @@ Use behavior-focused TDD for executable product behavior:
 
 Test public interfaces, domain rules, state transitions, authorization, validation, and failure behavior. Do not test private implementation details merely to raise coverage.
 
-External services, including AI providers, object storage, email, and maps, must be represented by deterministic fakes in automated tests. Live provider calls are permitted only in explicitly documented manual benchmarks and must never run in CI.
+Use deterministic fakes for external services and small, synthetic fixtures for venue imports, location searches and reviews. Keep automated tests independent of live datasets. Live provider calls during verification are permitted only in explicitly documented manual benchmarks and must never run in CI.
 
 Documentation-only changes do not require artificial automated tests.
 
@@ -47,4 +47,8 @@ Until then, do not claim that commands, CI workflows, or deployment checks exist
 
 ## Cost And Privacy
 
-The initial cloud and runtime budget is hard zero. New services must have a demonstrable free-tier path that cannot create an overage charge. Treat menu photographs and location data as sensitive user data; do not include real user data in fixtures, logs, or issue descriptions.
+The initial cloud and runtime budget is hard zero. New services must have a demonstrable free-tier path that cannot create an overage charge.
+
+Keep a diner's precise location out of URLs, logs, fixtures and issue descriptions. Use it only for the requested search. A venue's public business address is separate from the diner's position. Do not include real user data in fixtures, logs or issue descriptions.
+
+Before importing venue data, check the release's source licences and attribution requirements. Preserve the source, external identifier, release and required notices for imported records.
